@@ -46,7 +46,7 @@ python highlight_digest.py video1.mp4 --report-only   # 切り出しをせず検
 
 ## 必要環境
 
-- Python 3.11(`C:\Users\zaxis\AppData\Local\Programs\Python\Python311`)
+- Python 3.11(既定では `%LOCALAPPDATA%\Programs\Python\Python311` を想定)
 - ffmpeg / ffprobe(PATHが通っていること。winget等でインストール)
 - VLC media player(埋め込みプレビュー機能に必要。未インストールでも自動検出・生成自体は可能)
 - 主要パッケージ: `opencv-python`, `numpy`, `python-vlc`, `tkinterdnd2`(ドラッグ&ドロップ用、任意)
